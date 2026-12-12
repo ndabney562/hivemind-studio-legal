@@ -12,6 +12,9 @@
 
 </div>
 
+> [!TIP]
+> **TL;DR:** Terms of service, privacy policies, and OAuth verification assets for HiveMind AI and HiveMind Studio.
+
 <br/>
 
 <img src="icon.jpg" width="90" alt="HiveMind Studio icon">
